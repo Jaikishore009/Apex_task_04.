@@ -1,0 +1,6 @@
+# robots.txt for Mini Apps - Weather & Todo
+User-agent: *
+Allow: /
+
+# Sitemap URL
+Sitemap: https://apex-miniapps.example.com/sitemap.xml
